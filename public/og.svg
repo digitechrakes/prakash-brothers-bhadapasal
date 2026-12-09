@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8f5ee"/>
+  <circle cx="1070" cy="120" r="370" fill="none" stroke="#d9c7a3" stroke-width="2"/>
+  <circle cx="1070" cy="120" r="285" fill="none" stroke="#d9c7a3" stroke-width="2"/>
+  <text x="94" y="142" fill="#89621f" font-family="sans-serif" font-size="24" letter-spacing="5">LETANG · MORANG · NEPAL</text>
+  <text x="94" y="267" fill="#39291f" font-family="sans-serif" font-size="71" font-weight="700">प्रकाश ब्रदर्स</text>
+  <text x="94" y="355" fill="#39291f" font-family="sans-serif" font-size="71" font-weight="700">भाँडा पसल</text>
+  <text x="94" y="440" fill="#624a38" font-family="sans-serif" font-size="30">घरका लागि चाहिने सबै भाँडाकुँडा, एउटै ठाउँमा!</text>
+  <text x="94" y="500" fill="#89621f" font-family="sans-serif" font-size="20">खुद्रा तथा थोक</text>
+  <circle cx="930" cy="355" r="145" fill="#eee4d1" stroke="#d8c7a9" stroke-width="2"/>
+  <circle cx="930" cy="355" r="92" fill="none" stroke="#aa7830" stroke-width="9"/>
+  <circle cx="930" cy="355" r="68" fill="none" stroke="#aa7830" stroke-width="5"/>
+  <circle cx="930" cy="355" r="42" fill="none" stroke="#aa7830" stroke-width="3"/>
+</svg>

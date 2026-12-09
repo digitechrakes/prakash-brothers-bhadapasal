@@ -1,0 +1,5 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { isAdmin } from "@/lib/admin-auth";
+import { getPrisma } from "@/lib/db";
+export async function PATCH(request:Request,{params}:{params:Promise<{id:string}>}) { if(!(await isAdmin()))return NextResponse.json({error:"प्रवेश अनुमति छैन।"},{status:401}); const db=getPrisma();if(!db)return NextResponse.json({error:"Database जडान छैन।"},{status:503});let body:unknown;try{body=await request.json()}catch{return NextResponse.json({error:"विवरण बुझिएन।"},{status:400})}const schema=z.object({status:z.enum(["NEW","CONTACTED","QUOTED","CLOSED"]),internalNote:z.string().max(1000).optional()}).strict();const parsed=schema.safeParse(body);if(!parsed.success)return NextResponse.json({error:"स्थिति वा नोट जाँच्नुहोस्।"},{status:400});const {id}=await params;try{const enquiry=await db.wholesaleEnquiry.update({where:{id},data:parsed.data});return NextResponse.json({enquiry})}catch{return NextResponse.json({error:"सोधपुछ भेटिएन।"},{status:404})} }

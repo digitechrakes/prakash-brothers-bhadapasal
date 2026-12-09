@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+export const metadata: Metadata = { title: "फिर्ता तथा रिफन्ड नीति", alternates: { canonical: "/returns" } };
+export default function ReturnsPage() { return <main><section className="page-hero"><div className="container"><div className="breadcrumbs"><Link href="/">होम</Link><span>›</span><span>फिर्ता तथा रिफन्ड नीति</span></div><h1>फिर्ता तथा रिफन्ड नीति</h1></div></section><article className="container content-page"><p>फिर्ता, साटफेर र रिफन्डसम्बन्धी सर्तहरू व्यवसायले पुष्टि गर्न बाँकी छन्। अर्डर निश्चित गर्नु अघि पसलसँग लागू हुने नीतिबारे जानकारी लिनुहोस्।</p><p>पसलले स्वीकृत सर्त उपलब्ध गराएपछि यो पृष्ठ अद्यावधिक गरिनेछ।</p><Link className="button button-outline" href="/contact">पसललाई सोध्नुहोस्</Link></article></main>; }

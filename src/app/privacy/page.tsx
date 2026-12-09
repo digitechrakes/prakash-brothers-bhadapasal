@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+export const metadata: Metadata = { title: "गोपनीयता नीति", alternates: { canonical: "/privacy" } };
+export default function PrivacyPage() { return <main><section className="page-hero"><div className="container"><div className="breadcrumbs"><Link href="/">होम</Link><span>›</span><span>गोपनीयता नीति</span></div><h1>गोपनीयता नीति</h1></div></section><article className="container content-page"><p>अर्डर अनुरोध र थोक सोधपुछ प्राप्त गर्न नाम, मोबाइल नम्बर र ठेगाना जस्ता विवरण यस वेबसाइटले सङ्कलन गर्न सक्छ। ती विवरण अनुरोधबारे ग्राहकसँग सम्पर्क गर्न र अनुरोध व्यवस्थापन गर्न प्रयोग गरिन्छ।</p><p>व्यवसायका सम्पर्क विवरण तथा सञ्जालमा साझेदारी गर्ने प्राथमिकता पुष्टि भएपछि यो नीति अद्यावधिक गरिनेछ। विश्लेषण वा विज्ञापन ट्र्याकिङ कोडहरू हाल सक्षम गरिएको छैन।</p><p>गोपनीयतासम्बन्धी प्रश्नका लागि <Link className="text-link" href="/contact">सम्पर्क पृष्ठ</Link> प्रयोग गर्नुहोस्।</p></article></main>; }

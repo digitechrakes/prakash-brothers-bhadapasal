@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+export const metadata: Metadata = { title: "सेवा सर्तहरू", alternates: { canonical: "/terms" } };
+export default function TermsPage() { return <main><section className="page-hero"><div className="container"><div className="breadcrumbs"><Link href="/">होम</Link><span>›</span><span>सेवा सर्तहरू</span></div><h1>सेवा सर्तहरू</h1></div></section><article className="container content-page"><p>वेबसाइटमा देखिएका केही सामग्री विकासका नमुना हुन्। पसलले पुष्टि नगरेसम्म ती वास्तविक मौज्दात, मूल्य वा बिक्रीको प्रस्ताव होइनन्।</p><p>अर्डर अनुरोध प्राप्त भएपछि पसलले मूल्य, मौज्दात, ढुवानी क्षेत्र र लागू हुने भुक्तानी विकल्पको विवरण पुष्टि गर्नेछ। पुष्टि नहुँदासम्म अर्डर निश्चित हुँदैन।</p><p>पसलले अन्तिम बिक्री सर्तहरू उपलब्ध गराएपछि यो पृष्ठ अद्यावधिक हुनेछ।</p></article></main>; }
