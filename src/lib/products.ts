@@ -10,11 +10,20 @@ export type Product = {
   stock: number | null;
   sample: boolean;
   art: "plate" | "pot" | "puja" | "pan";
+  images?: string[];
 };
+
+export const copperUtensilImages = [
+  "/copper/COPPER-UTENSILS-1.webp",
+  "/copper/copper-utensils-2.avif",
+  "/copper/copper-utensils-3.jpg",
+  "/copper/copper-thaal.jpg",
+  "/copper/Copper-Handi.webp",
+];
 
 // Intentionally marked development samples: no prices, stock, or specifications are fabricated.
 export const products: Product[] = [
-  { id: "sample-taama-thaal", slug: "taama-thaal", sku:null, name: "नमुना: तामाको थाल", category: "तामा तथा पित्तल", categorySlug: "taama-pittal", description: "उत्पादनको वास्तविक विवरण र तस्बिर पसलबाट पुष्टि भएपछि यहाँ देखाइनेछ।", pricePaisa: null, stock: null, sample: true, art: "plate" },
+  { id: "sample-taama-thaal", slug: "taama-thaal", sku:null, name: "तामाका भाँडाकुँडाहरू", category: "तामा तथा पित्तल", categorySlug: "taama-pittal", description: "तामाका घरायसी भाँडाकुँडाका तस्बिरहरू यहाँ राखिएका छन्। ठ्याक्कै प्रकार, मूल्य र मौज्दात पसलबाट पुष्टि हुन बाँकी छ।", pricePaisa: null, stock: null, sample: true, art: "plate", images: copperUtensilImages },
   { id: "sample-pittal-lota", slug: "pittal-lota", sku:null, name: "नमुना: पित्तलको लोटा", category: "तामा तथा पित्तल", categorySlug: "taama-pittal", description: "सामग्री, आकार र मूल्य पसलले थपेपछि ग्राहकलाई देखाइनेछ।", pricePaisa: null, stock: null, sample: true, art: "pot" },
   { id: "sample-kitchen-pot", slug: "kitchen-pot", sku:null, name: "नमुना: भान्छाको भाँडा", category: "भान्छाका भाँडाकुँडा", categorySlug: "kitchenware", description: "यो विकासका लागि राखिएको नमुना सामग्री हो, वास्तविक मौज्दात होइन।", pricePaisa: null, stock: null, sample: true, art: "pan" },
   { id: "sample-puja-set", slug: "puja-set", sku:null, name: "नमुना: पूजा सामग्री", category: "पूजा तथा धार्मिक सामग्री", categorySlug: "puja", description: "उत्पादन विवरण पसलले पुष्टि गरेपछि प्रकाशित गर्न सकिन्छ।", pricePaisa: null, stock: null, sample: true, art: "puja" },

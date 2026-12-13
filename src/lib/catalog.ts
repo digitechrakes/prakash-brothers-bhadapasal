@@ -8,7 +8,23 @@ export async function getPublicProducts(): Promise<Product[]> {
   try {
     const records = await db.product.findMany({ where: { published: true }, include: { category: true, inventory: true }, orderBy: [{ featured: "desc" }, { createdAt: "desc" }] });
     if (!records.length) return demoProducts;
-    return records.map((record) => ({ id: record.id, slug: record.slug, sku: record.sku, name: record.name, category: record.category?.name ?? "घरायसी सामग्री", categorySlug: record.category?.slug ?? "household", description: record.description ?? "विवरण पसलले थप्न बाँकी छ।", pricePaisa: record.pricePaisa, stock: record.inventory?.quantity ?? null, sample: record.isSample, art: artFor(record.category?.slug ?? "") }));
+    return records.map((record) => {
+      const sampleContent = record.isSample ? demoProducts.find((product) => product.slug === record.slug) : undefined;
+      return {
+        id: record.id,
+        slug: record.slug,
+        sku: record.sku,
+        name: sampleContent?.name ?? record.name,
+        category: record.category?.name ?? "घरायसी सामग्री",
+        categorySlug: record.category?.slug ?? "household",
+        description: sampleContent?.description ?? record.description ?? "विवरण पसलले थप्न बाँकी छ।",
+        pricePaisa: record.pricePaisa,
+        stock: record.inventory?.quantity ?? null,
+        sample: record.isSample,
+        art: artFor(record.category?.slug ?? ""),
+        images: sampleContent?.images,
+      };
+    });
   } catch { return demoProducts; }
 }
 

@@ -10,7 +10,7 @@ const seedCategories = [
   { id: "demo-category-puja", slug: "puja", name: "पूजा तथा धार्मिक सामग्री", description: "पूजा र संस्कारमा प्रयोग हुने सामग्रीहरू", sortOrder: 4 },
 ];
 const seedProducts = [
-  { id: "sample-taama-thaal", slug: "taama-thaal", name: "नमुना: तामाको थाल", categorySlug: "taama-pittal", description: "उत्पादनको वास्तविक विवरण र तस्बिर पसलबाट पुष्टि भएपछि यहाँ देखाइनेछ।" },
+  { id: "sample-taama-thaal", slug: "taama-thaal", name: "तामाका भाँडाकुँडाहरू", categorySlug: "taama-pittal", description: "तामाका घरायसी भाँडाकुँडाका तस्बिरहरू यहाँ राखिएका छन्। ठ्याक्कै प्रकार, मूल्य र मौज्दात पसलबाट पुष्टि हुन बाँकी छ।" },
   { id: "sample-pittal-lota", slug: "pittal-lota", name: "नमुना: पित्तलको लोटा", categorySlug: "taama-pittal", description: "सामग्री, आकार र मूल्य पसलले थपेपछि ग्राहकलाई देखाइनेछ।" },
   { id: "sample-kitchen-pot", slug: "kitchen-pot", name: "नमुना: भान्छाको भाँडा", categorySlug: "kitchenware", description: "यो विकासका लागि राखिएको नमुना सामग्री हो, वास्तविक मौज्दात होइन।" },
   { id: "sample-puja-set", slug: "puja-set", name: "नमुना: पूजा सामग्री", categorySlug: "puja", description: "उत्पादन विवरण पसलले पुष्टि गरेपछि प्रकाशित गर्न सकिन्छ।" },
